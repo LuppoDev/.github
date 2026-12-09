@@ -78,21 +78,20 @@
 
 ---
 
+<!--
 ## 📂 Progetti Principali
 
-| Repository                                                   | Descrizione                          | Stack               | Stars |
-| ------------------------------------------------------------ | ------------------------------------ | ------------------- | ----- |
-| [**Informatica**](https://github.com/LuppoDev/Informatica)   | Algoritmi e programmi scolastici     | Java, C++, Python   | ⭐ 3  |
-| [**TEPSIT**](https://github.com/LuppoDev/TEPSIT)             | Sviluppo web e interfacce UI         | HTML, CSS, JS       | ⭐ 2  |
-| [**Sistemi**](https://github.com/LuppoDev/Sistemi)           | Configurazione reti e infrastrutture | Cisco Packet Tracer | ⭐ 1  |
-| [**Appunti**](https://github.com/LuppoDev/Appunti)           | Note e materiale scolastico          | TypeScript          | ⭐ 1  |
+| Repository                                                    | Descrizione              | Stack            | Stars |
+| ------------------------------------------------------------- | ------------------------ | ---------------- | ----- |
+| [**NomeRepo**](https://github.com/LuppoDev/NomeRepo)         | Breve descrizione        | Tech1, Tech2     | ⭐ 0  |
 
 ---
+-->
 
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LuppoDev/LuppoDev/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
+  <img src="https://raw.githubusercontent.com/LuppoDev/.github/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
 </p>
 
 ---
